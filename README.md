@@ -3,8 +3,8 @@
 独立静态全球广播电视发现平台，通过 GitHub Pages 使用。直接打开 index.html 即可使用基本目录；在线广播搜索和媒体需要网络。
 
 ## 真实来源（2026-12-29 快照）
-- [iptv-org/database](https://github.com/iptv-org/database) CC0：30,350 条非成人、未标为停播的频道记录；23,697 条附官网，231 个国家/地区。没有使用该项目的 IPTV 播放列表。
-- [Radio Browser](https://www.radio-browser.info/) 公共领域目录，按需检索、分页、多镜像和本地 1,174 条电台元数据备份。最近检查通过不等于本站实际播放。
+- [iptv-org/database](https://github.com/iptv-org/database) CC0：30,350 条非成人、未标为停播的频道记录；23,697 条附官网，231 个国家/地区。另筛选了公开社区 IPTV 索引中与官方域名匹配的 HTTPS HLS 候选，不含匿名转播、鉴权参数、私有地址或请求头伪造。
+- [Radio Browser](https://www.radio-browser.info/) 公共领域目录，按需检索、分页、多镜像和本地扩展电台元数据备份（中国区 2,598 条社区近期检查记录）。最近检查通过不等于本站实际播放。
 - [广电总局](https://www.nrta.gov.cn/col/col69/index.html) 截至 2026-11-30：386 家地级以上机构、2,097 家县级机构；机构名录不是线上直播源。
 - [央视网](https://tv.cctv.com/live/) / [央视频](https://www.yangshipin.cn/) / [云听](https://www.radio.cn/) 官方入口。
 - [Natural Earth](https://www.naturalearthdata.com/) public-domain data via [geo-countries](https://github.com/datasets/geo-countries), simplified map as directory navigation.
@@ -21,3 +21,6 @@ AIR 液态毛玻璃界面、顶部浮动导航、双栏探索工作台、全球�
 
 ## AIR Motion
 动态极光、玻璃高光、地球装饰光轨、鼠标反射与轻微视差、频道和页面过渡、真实播放状态灯。动效可在偏好中关闭，遵循系统减少动态效果设置；装饰光轨不表示真实电台位置或播放状态。
+
+## 站内播放优先
+默认频道目录只显示站内播放入口，包括公开 HLS、市政官方嵌入和央视官方网页等；完整目录与监管名录保留无公开来源的台站。公开同域 HLS 来源不是全台实播保证，中国区清单通过检查 12 条；不转播、不代理、不绕过地区、登录、CORS 或 DRM 限制。
