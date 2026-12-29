@@ -1,4 +1,4 @@
-# 寰波 · WORLDWAVE
+# 风墨·TVFM
 
 独立静态全球广播电视发现平台，通过 GitHub Pages 使用。直接打开 index.html 即可使用基本目录；在线广播搜索和媒体需要网络。
 
