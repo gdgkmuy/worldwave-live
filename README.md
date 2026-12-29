@@ -1,0 +1,16 @@
+# 寰波 · WORLDWAVE
+
+独立静态全球广播电视发现平台，通过 GitHub Pages 使用。直接打开 index.html 即可使用基本目录；在线广播搜索和媒体需要网络。
+
+## 真实来源（2026-12-29 快照）
+- [iptv-org/database](https://github.com/iptv-org/database) CC0：30,350 条非成人、未标为停播的频道记录；23,697 条附官网，231 个国家/地区。没有使用该项目的 IPTV 播放列表。
+- [Radio Browser](https://www.radio-browser.info/) 公共领域目录，按需检索、分页、多镜像和本地 1,174 条电台元数据备份。最近检查通过不等于本站实际播放。
+- [广电总局](https://www.nrta.gov.cn/col/col69/index.html) 截至 2026-11-30：386 家地级以上机构、2,097 家县级机构；机构名录不是线上直播源。
+- [央视网](https://tv.cctv.com/live/) / [央视频](https://www.yangshipin.cn/) / [云听](https://www.radio.cn/) 官方入口。
+- [Natural Earth](https://www.naturalearthdata.com/) public-domain data via [geo-countries](https://github.com/datasets/geo-countries), simplified map as directory navigation.
+- [HLS.js 1.6.13](https://github.com/video-dev/hls.js) Apache License 2.0 (see HLS-LICENSE.txt).
+
+电视官网索引和可嵌入官方播放器分开标注；未提供公开直播的频道不能在站内播放。电台的社区来源不保证授权、准确性或可用性，只使用有权访问的来源。无媒体转播代理、录制、绕过版权/地区限制或认证。无 API 密钥、后台或账户。自定义源仅支持公开 HTTPS，勿输入包含凭据的链接。浏览器数据默认只保留在会话中，可选本机留存。
+
+## 功能
+全球索引地图、国家地区/类别/省份/频道搜索、官方注册机构台账、官方播放器嵌入、HTML5/HLS 自适应播放、音量、静音、全屏、画中画、一次重连、睡眠定时、收藏历史、随机探索、M3U/JSON 自定义源导入导出、移动适配。节目单由原平台提供。
