@@ -18,3 +18,6 @@ AIR 液态毛玻璃界面、顶部浮动导航、双栏探索工作台、全球�
 ## 官方嵌入入口
 - [EU Audiovisual Service](https://audiovisual.ec.europa.eu/en/about-player) （抽测嵌入受限，保留官网入口）与 [Sioux Falls CityLink](https://www.siouxfalls.gov/government/citylink) 提供公开直播入口，CityLink 官方嵌入已实际显示直播画面。第三方源是否播放取决于其播出时段与网络。
 - 已将抽测中失效或被拒绝的 France 24、CNA、Sky News 嵌入改为稳定官方链接。
+
+## AIR Motion
+动态极光、玻璃高光、地球装饰光轨、鼠标反射与轻微视差、频道和页面过渡、真实播放状态灯。动效可在偏好中关闭，遵循系统减少动态效果设置；装饰光轨不表示真实电台位置或播放状态。
