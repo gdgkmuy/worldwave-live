@@ -16,5 +16,5 @@
 AIR 液态毛玻璃界面、顶部浮动导航、双栏探索工作台、全球索引地图、国家地区/类别/省份/频道搜索、官方注册机构台账、官方播放器嵌入、HTML5/HLS 自适应播放、音量、静音、全屏、画中画、一次重连、睡眠定时、收藏历史、随机探索、M3U/JSON 自定义源导入导出、移动适配。节目单由原平台提供。
 
 ## 官方嵌入入口
-- [EU Audiovisual Service](https://audiovisual.ec.europa.eu/en/about-player) 与 [Sioux Falls CityLink](https://www.siouxfalls.gov/government/citylink) 提供公开嵌入组件。第三方源是否播放取决于其播出时段与网络。
+- [EU Audiovisual Service](https://audiovisual.ec.europa.eu/en/about-player) （抽测嵌入受限，保留官网入口）与 [Sioux Falls CityLink](https://www.siouxfalls.gov/government/citylink) 提供公开直播入口，CityLink 官方嵌入已实际显示直播画面。第三方源是否播放取决于其播出时段与网络。
 - 已将抽测中失效或被拒绝的 France 24、CNA、Sky News 嵌入改为稳定官方链接。
